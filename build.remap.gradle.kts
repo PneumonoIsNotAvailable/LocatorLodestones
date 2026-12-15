@@ -1,5 +1,5 @@
 plugins {
-	id("fabric-loom") version "1.15-SNAPSHOT"
+	id("fabric-loom") version "1.19-SNAPSHOT"
 	id("maven-publish")
 	id("me.modmuss50.mod-publish-plugin") version "1.0.0"
 }
@@ -33,7 +33,7 @@ loom {
 dependencies {
 	minecraft("com.mojang:minecraft:${stonecutter.current.version}")
 	mappings(loom.officialMojangMappings())
-	modImplementation("net.fabricmc:fabric-loader:0.19.3")
+	modImplementation("net.fabricmc:fabric-loader:0.20.1")
 
 	// Fabric API
 	modImplementation("net.fabricmc.fabric-api:fabric-api:${property("fabric_version")}")

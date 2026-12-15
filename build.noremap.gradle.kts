@@ -1,5 +1,5 @@
 plugins {
-	id("net.fabricmc.fabric-loom") version "1.15-SNAPSHOT"
+	id("net.fabricmc.fabric-loom") version "1.19-SNAPSHOT"
 	id("maven-publish")
 	id("me.modmuss50.mod-publish-plugin") version "1.0.0"
 }
@@ -32,7 +32,7 @@ loom {
 
 dependencies {
 	minecraft("com.mojang:minecraft:${stonecutter.current.version}")
-	implementation("net.fabricmc:fabric-loader:0.19.3")
+	implementation("net.fabricmc:fabric-loader:0.20.1")
 
 	// Fabric API
 	implementation("net.fabricmc.fabric-api:fabric-api:${property("fabric_version")}")
@@ -116,7 +116,7 @@ publishMods {
 		}
 	}
 
-	if (stonecutter.current.project == "26.3") {
+	if (stonecutter.current.project == "26.4") {
 		discord {
 			webhookUrl = discordToken
 

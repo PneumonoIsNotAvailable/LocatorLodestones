@@ -38,7 +38,7 @@ public abstract class LocatorBarMixin implements /*? if >=26.2 {*/ContextualBar/
             method = /*? if >=26.1 {*/"extractRenderState"/*?} else {*//*"render"*//*?}*/,
             at = @At("RETURN")
     )
-    private void renderClientWaypoints(/*? if >=26.1 {*/GuiGraphicsExtractor/*?} else {*//*GuiGraphics*//*?}*/ graphics, DeltaTracker tickCounter, CallbackInfo ci) {
-        WaypointNameRendering.renderNames(this.minecraft, graphics, tickCounter, this.top(this.minecraft.getWindow()));
+    private void renderClientWaypoints(/*? if >=26.1 {*/GuiGraphicsExtractor/*?} else {*//*GuiGraphics*//*?}*/ graphics,/*? if <26.4 {*//* DeltaTracker tickCounter,*//*?}*/ CallbackInfo ci) {
+        WaypointNameRendering.renderNames(this.minecraft, graphics, /*? if >=26.4 {*/graphics.deltaTracker()/*?} else {*//*tickCounter*//*?}*/, this.top(this.minecraft.getWindow()));
     }
 }
